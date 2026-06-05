@@ -1,0 +1,90 @@
+{
+  "projects": [
+    {
+      "id": "click-lafont",
+      "title": "Click LaFont",
+      "subtitle": "3D animated character brand",
+      "description": "A personal creative brand built around a custom 3D hand character — modeled, rigged, and animated in Blender. Short-form animations are posted regularly on Instagram and TikTok. The character doubles as an interactive web mascot, appearing across portfolio sites with drag-and-drop navigation and typewriter dialogue tied to each page's content.",
+      "tags": [
+        "3d",
+        "blender",
+        "creative",
+        "brand",
+        "animation",
+        "web"
+      ],
+      "year": 2024,
+      "status": "active",
+      "url": "https://linktr.ee/clicklafont",
+      "github": null,
+      "featured": true,
+      "thumb": "assets/projects/click-lafont/blender_screenshot.png",
+      "images": [
+        "assets/projects/click-lafont/blender_screenshot.png",
+        "assets/projects/click-lafont/blender_geometrynodes.png"
+      ]
+    },
+    {
+      "id": "hormiga",
+      "title": "Hormiga",
+      "subtitle": "Newsletter builder for Latine Outreach Network",
+      "description": "A desktop application built in Python for the Latine Outreach Network at Oregon State University. Features a drag-and-drop newsletter canvas with categorized section blocks, one-click bilingual translation between English and Spanish, and data-driven sections that pull from live event and job listing data. Used to produce and distribute monthly newsletters to the campus Latine community.",
+      "tags": [
+        "python",
+        "desktop",
+        "tool",
+        "bilingual",
+        "communication",
+        "design"
+      ],
+      "year": 2026,
+      "status": "active",
+      "url": "https://github.com/migriv24/hormiga-releases",
+      "github": "https://github.com/migriv24/hormiga",
+      "featured": true,
+      "thumb": "assets/projects/hormiga/hormiga_screenshot.png",
+      "images": [
+        "assets/projects/hormiga/hormiga_screenshot.png"
+      ]
+    },
+    {
+      "id": "nomad",
+      "title": "Nomad",
+      "subtitle": "CSV import and schema mapping tool",
+      "description": "A desktop data tool for importing CSV files, defining and applying column schemas, and exporting cleaned datasets. Features an outline view, schema editor with type validation, and an export pipeline.",
+      "tags": [
+        "tool",
+        "desktop",
+        "data"
+      ],
+      "year": 2024,
+      "status": "complete",
+      "url": null,
+      "github": null,
+      "featured": false,
+      "thumb": "assets/projects/nomad/nomad_screenshot.png",
+      "images": [
+        "assets/projects/nomad/nomad_screenshot.png"
+      ]
+    },
+    {
+      "id": "bi103-portfolio",
+      "title": "BI 103 Biology Portfolio",
+      "subtitle": "Nine-lab interactive biology portfolio",
+      "description": "A landing page tying together nine interactive biology lab websites, each addressing one of nine course learning outcomes. Features an animated orbit bubble layout, Frutiger Aero light aesthetic, and Click LaFont as a persistent character guide across all sites. Each lab has its own interactive content — games, data visualizations, movement lab recordings, and more.",
+      "tags": [
+        "web",
+        "design",
+        "academic",
+        "javascript"
+      ],
+      "year": 2026,
+      "status": "complete",
+      "url": "https://migriv24.github.io/bi103-final-portfolio/",
+      "github": "https://github.com/migriv24/bi103-final-portfolio",
+      "featured": false,
+      "thumb": null,
+      "images": []
+    }
+  ]
+}

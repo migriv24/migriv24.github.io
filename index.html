@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miguel Rivas — Portfolio</title>
+  <meta name="description" content="Portfolio of Miguel Rivas — Digital Communications graduate, bilingual, Eugene OR area." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-name">Miguel Rivas</a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="nav-resume-btn" id="resumeBtn">Resume</button>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV DRAWER -->
+  <div id="mobileNav" class="mobile-nav">
+    <a href="#projects" class="mn-link">Projects</a>
+    <a href="#experience" class="mn-link">Experience</a>
+    <a href="#about" class="mn-link">About</a>
+    <a href="#contact" class="mn-link">Contact</a>
+    <button class="mn-resume" id="mobileResumeBtn">Resume</button>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow" id="heroEyebrow"></p>
+        <h1 class="hero-name">Miguel<br />Rivas</h1>
+        <p class="hero-bio" id="heroBio"></p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <button class="btn-secondary" id="heroResumeBtn">Download Resume</button>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img id="heroPhoto" src="" alt="Miguel Rivas" class="hero-photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <h2 class="section-title">Projects</h2>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="web">Web</button>
+        <button class="filter-chip" data-filter="game">Game</button>
+        <button class="filter-chip" data-filter="3d">3D &amp; Animation</button>
+        <button class="filter-chip" data-filter="communication">Communication</button>
+        <button class="filter-chip" data-filter="tool">Tools</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <div class="grid-loading">Loading projects...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="alt-bg">
+    <div class="section-inner">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner about-grid">
+      <div class="about-text" id="aboutText">
+        <h2 class="section-title">About</h2>
+      </div>
+      <div class="skills-panel" id="skillsPanel"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt-bg">
+    <div class="section-inner contact-inner">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-sub" id="contactSub"></p>
+      <div class="contact-links" id="contactLinks"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span>Miguel Rivas &copy; 2026</span>
+      <a id="footerArchive" href="" target="_blank" rel="noopener" class="footer-archive"></a>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL OVERLAY -->
+  <div id="projectOverlay" class="overlay" aria-hidden="true">
+    <div class="overlay-inner">
+      <button class="overlay-close" id="overlayClose" aria-label="Close">&times;</button>
+      <div id="overlayContent" class="overlay-content"></div>
+    </div>
+  </div>
+
+  <!-- RESUME MODAL -->
+  <div id="resumeModal" class="modal-bg" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="resumeModalClose">&times;</button>
+      <h2 class="modal-title">Download Resume</h2>
+      <p class="modal-sub">Choose a focus to tailor the projects section.</p>
+      <div class="resume-options" id="resumeOptions">
+        <label class="ro-item">
+          <input type="radio" name="resumeFilter" value="all" checked />
+          <div class="ro-text">
+            <span class="ro-label">General</span>
+            <span class="ro-desc">All projects included</span>
+          </div>
+        </label>
+        <label class="ro-item">
+          <input type="radio" name="resumeFilter" value="tech" />
+          <div class="ro-text">
+            <span class="ro-label">Tech / Development</span>
+            <span class="ro-desc">Web, game, and software projects</span>
+          </div>
+        </label>
+        <label class="ro-item">
+          <input type="radio" name="resumeFilter" value="communication" />
+          <div class="ro-text">
+            <span class="ro-label">Communication &amp; Design</span>
+            <span class="ro-desc">Outreach, bilingual, and design work</span>
+          </div>
+        </label>
+        <label class="ro-item">
+          <input type="radio" name="resumeFilter" value="game" />
+          <div class="ro-text">
+            <span class="ro-label">Game Industry</span>
+            <span class="ro-desc">Game dev and 3D / creative projects</span>
+          </div>
+        </label>
+      </div>
+      <button class="modal-generate" id="generateResumeBtn">Generate PDF</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
