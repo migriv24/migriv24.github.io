@@ -48,26 +48,6 @@
       ]
     },
     {
-      "id": "nomad",
-      "title": "Nomad",
-      "subtitle": "CSV import and schema mapping tool",
-      "description": "A desktop data tool for importing CSV files, defining and applying column schemas, and exporting cleaned datasets. Features an outline view, schema editor with type validation, and an export pipeline.",
-      "tags": [
-        "tool",
-        "desktop",
-        "data"
-      ],
-      "year": 2024,
-      "status": "complete",
-      "url": null,
-      "github": null,
-      "featured": false,
-      "thumb": "assets/projects/nomad/nomad_screenshot.png",
-      "images": [
-        "assets/projects/nomad/nomad_screenshot.png"
-      ]
-    },
-    {
       "id": "bi103-portfolio",
       "title": "BI 103 Biology Portfolio",
       "subtitle": "Nine-lab interactive biology portfolio",
